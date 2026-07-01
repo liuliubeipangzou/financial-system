@@ -68,6 +68,12 @@ SOURCE /path/to/backend/migrations/demo_data.sql;
 
 或者打开 [backend/migrations/demo_data.sql](/Users/tulei/code/ai/financial-system/backend/migrations/demo_data.sql)，把内容粘贴到 MySQL shell 执行。
 
+手动连接 MySQL 时需要把数据库名放到最后，或进入后执行 `USE railway;`：
+
+```bash
+mysql -h reseau.proxy.rlwy.net -P 44325 -u root -p railway --default-character-set=utf8mb4
+```
+
 ## 核心业务
 
 - 金额统一使用最小货币单位的 `int64`，币种使用 ISO 4217 三位码。

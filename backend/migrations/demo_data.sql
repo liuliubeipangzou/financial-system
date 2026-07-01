@@ -2,6 +2,9 @@
 -- Safe to run multiple times: customer/account/task/rule rows are upserted,
 -- and demo transactions are inserted only when their transaction_no is absent.
 
+USE railway;
+SET NAMES utf8mb4;
+
 INSERT INTO customers (created_at, updated_at, name, email, phone, kyc_status, risk_level, external_id)
 VALUES
   (NOW(), NOW(), '星河科技有限公司', 'finance@galaxy-tech.example', '13800010001', 'verified', 'normal', 'DEMO-CUST-001'),
