@@ -1,0 +1,5 @@
+-- The service runs GORM AutoMigrate at startup for local development.
+-- This file documents the v1 schema boundary for teams that prefer SQL migration workflows.
+-- Core tables: users, roles, permissions, customers, accounts, account_balances,
+-- transactions, ledger_journals, ledger_entries, risk_rules, audit_logs,
+-- reconciliation_tasks, user_roles, role_permissions.
